@@ -17239,6 +17239,12 @@
   },
   "speeches": [
     {
+      "title": "Cook, Continuous Improvement in Financial Stability Analysis",
+      "date": "Fri, 11 Dec 2026 19:15:00 GMT",
+      "description": "Speech At the New York Association for Business Economics, New York, New York",
+      "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm"
+    },
+    {
       "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
       "date": "Wed, 25 Nov 2026 12:25:00 GMT",
       "description": "Speech At the ASBA–BCBS–FSI High-Level Meeting for the Americas on Banking Supervision, Brasília, Brazil (via pre-recorded video)",
@@ -17321,12 +17327,6 @@
       "date": "Thu, 8 Oct 2026 08:30:00 GMT",
       "description": "Speech At the Istanbul Economic Forum, Central Bank of the Republic of Türkiye, Istanbul, Türkiye",
       "url": "https://www.federalreserve.gov/newsevents/speech/waller20261008a.htm"
-    },
-    {
-      "title": "Bowman, Modernizing the Regulatory and Supervisory Landscape",
-      "date": "Tue, 6 Oct 2026 14:45:00 GMT",
-      "description": "Speech At the 2026 Community Banking Research Conference, sponsored by the Federal Reserve System, the Conference of State Bank Supervisors, and the Federal Deposit Insurance Corporation, St. Louis, Missouri",
-      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261006a.htm"
     }
   ]
 }
