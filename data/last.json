@@ -17239,6 +17239,12 @@
   },
   "speeches": [
     {
+      "title": "Bowman, Introductory Remarks",
+      "date": "Tue, 15 Dec 2026 12:00:00 GMT",
+      "description": "Speech At the Financial Stability Board Virtual Outreach Event on the Consultation Report for Regulatory and Supervisory Modernisation (via pre-recorded video)",
+      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm"
+    },
+    {
       "title": "Cook, Continuous Improvement in Financial Stability Analysis",
       "date": "Fri, 11 Dec 2026 19:15:00 GMT",
       "description": "Speech At the New York Association for Business Economics, New York, New York",
@@ -17321,12 +17327,6 @@
       "date": "Thu, 15 Oct 2026 02:55:00 GMT",
       "description": "Speech At the Bangkok Economic Festival, Reinventing Bretton Woods Committee, Bangkok, Thailand",
       "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261014a.htm"
-    },
-    {
-      "title": "Waller, The Signaling Value of the Summary of Economic Projections",
-      "date": "Thu, 8 Oct 2026 08:30:00 GMT",
-      "description": "Speech At the Istanbul Economic Forum, Central Bank of the Republic of Türkiye, Istanbul, Türkiye",
-      "url": "https://www.federalreserve.gov/newsevents/speech/waller20261008a.htm"
     }
   ]
 }
