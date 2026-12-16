@@ -17239,6 +17239,12 @@
   },
   "speeches": [
     {
+      "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+      "date": "Wed, 16 Dec 2026 14:00:00 GMT",
+      "description": "Speech At \"Balancing Innovation with Ideals and Integrity: Evolution and Revolution with Lessons from Legacies\" Yale CEO Summit hosted by the Chief Executive Leadership Institute, Yale School of Management, New York, New York",
+      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+    },
+    {
       "title": "Bowman, Introductory Remarks",
       "date": "Tue, 15 Dec 2026 12:00:00 GMT",
       "description": "Speech At the Financial Stability Board Virtual Outreach Event on the Consultation Report for Regulatory and Supervisory Modernisation (via pre-recorded video)",
@@ -17321,12 +17327,6 @@
       "date": "Tue, 10 Nov 2026 09:00:00 GMT",
       "description": "Speech At the Bank of England Watchers Conference King’s Business School and Money, Macro and Finance Society, London, United Kingdom",
       "url": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm"
-    },
-    {
-      "title": "Bowman, Supervisory Modernization After Silicon Valley Bank",
-      "date": "Thu, 15 Oct 2026 02:55:00 GMT",
-      "description": "Speech At the Bangkok Economic Festival, Reinventing Bretton Woods Committee, Bangkok, Thailand",
-      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261014a.htm"
     }
   ]
 }
