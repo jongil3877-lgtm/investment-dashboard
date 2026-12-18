@@ -17239,6 +17239,12 @@
   },
   "speeches": [
     {
+      "title": "Bowman, Opening Remarks",
+      "date": "Fri, 18 Dec 2026 16:00:00 GMT",
+      "description": "Speech At the Policy Roundtable: A Discussion with Federal and State Financial Regulators and Industry Leaders, Little Rock, Arkansas",
+      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm"
+    },
+    {
       "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
       "date": "Wed, 16 Dec 2026 14:00:00 GMT",
       "description": "Speech At \"Balancing Innovation with Ideals and Integrity: Evolution and Revolution with Lessons from Legacies\" Yale CEO Summit hosted by the Chief Executive Leadership Institute, Yale School of Management, New York, New York",
@@ -17321,12 +17327,6 @@
       "date": "Tue, 10 Nov 2026 20:30:00 GMT",
       "description": "Speech At the C. Peter McColough Series on International Economics Council on Foreign Relations, Washington, D.C.",
       "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm"
-    },
-    {
-      "title": "Waller, The Economic Outlook and Some Thoughts on Labor Market Dynamism",
-      "date": "Tue, 10 Nov 2026 09:00:00 GMT",
-      "description": "Speech At the Bank of England Watchers Conference King’s Business School and Money, Macro and Finance Society, London, United Kingdom",
-      "url": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm"
     }
   ]
 }
